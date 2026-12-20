@@ -1,0 +1,41 @@
+test_exhaustive (tests.test_dice.DiceTests.test_exhaustive) ... ok
+test_invalid (tests.test_dice.DiceTests.test_invalid) ... ok
+test_large (tests.test_dice.DiceTests.test_large) ... ok
+test_mean (tests.test_dice.DiceTests.test_mean) ... ok
+test_roll_bounds (tests.test_dice.DiceTests.test_roll_bounds) ... ok
+test_single_dice (tests.test_dice.DiceTests.test_single_dice) ... ok
+test_two_d6 (tests.test_dice.DiceTests.test_two_d6) ... ok
+test_integration (tests.test_m2.NotationTests.test_integration) ... ok
+test_invalid (tests.test_m2.NotationTests.test_invalid) ... ok
+test_valid (tests.test_m2.NotationTests.test_valid) ... ok
+test_boundaries (tests.test_m2.TargetTests.test_boundaries) ... ok
+test_comparisons (tests.test_m2.TargetTests.test_comparisons) ... ok
+test_complement (tests.test_m2.TargetTests.test_complement) ... ok
+test_invalid (tests.test_m2.TargetTests.test_invalid) ... ok
+test_large_exact (tests.test_m2.TargetTests.test_large_exact) ... ok
+test_negative_modifier (tests.test_m2.TargetTests.test_negative_modifier) ... ok
+test_calculation (tests.test_m3.CalculationTests.test_calculation) ... ok
+test_invalid_notation (tests.test_m3.CalculationTests.test_invalid_notation) ... ok
+test_invalid_target (tests.test_m3.CalculationTests.test_invalid_target) ... ok
+test_default_and_chart (tests.test_m3.GuiTests.test_default_and_chart) ... ok
+test_invalid_and_recovery (tests.test_m3.GuiTests.test_invalid_and_recovery) ... ok
+test_large_distribution (tests.test_m3.GuiTests.test_large_distribution) ... ok
+test_roll (tests.test_m3.GuiTests.test_roll) ... ok
+test_default_and_chart (tests.test_m4.GuiAudit.test_default_and_chart) ... ok
+test_invalid_and_recovery (tests.test_m4.GuiAudit.test_invalid_and_recovery) ... ok
+test_invalid_roll_recovery (tests.test_m4.GuiAudit.test_invalid_roll_recovery) ... ok
+test_invalid_target_recovery (tests.test_m4.GuiAudit.test_invalid_target_recovery) ... ok
+test_large_distribution (tests.test_m4.GuiAudit.test_large_distribution) ... ok
+test_resize_and_repeated_refresh (tests.test_m4.GuiAudit.test_resize_and_repeated_refresh) ... ok
+test_roll (tests.test_m4.GuiAudit.test_roll) ... ok
+test_all_supported_maximum_pools (tests.test_m4.NumericalAudit.test_all_supported_maximum_pools) ... ok
+test_independent_enumeration (tests.test_m4.NumericalAudit.test_independent_enumeration) ... ok
+test_invalid_targets (tests.test_m4.NumericalAudit.test_invalid_targets) ... ok
+test_large_modifier (tests.test_m4.NumericalAudit.test_large_modifier) ... ok
+test_notation_limits (tests.test_m4.NumericalAudit.test_notation_limits) ... ok
+test_roll_extremes (tests.test_m4.NumericalAudit.test_roll_extremes) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.986s
+
+OK

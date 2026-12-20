@@ -1,0 +1,4 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.13.5
+2d6 median ms 0.01 max ms 0.2
+100d6 median ms 6.022 max ms 6.224
+100d100 median ms 133.794 max ms 138.274

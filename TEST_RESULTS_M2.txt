@@ -1,0 +1,21 @@
+test_exhaustive (tests.test_dice.DiceTests.test_exhaustive) ... ok
+test_invalid (tests.test_dice.DiceTests.test_invalid) ... ok
+test_large (tests.test_dice.DiceTests.test_large) ... ok
+test_mean (tests.test_dice.DiceTests.test_mean) ... ok
+test_roll_bounds (tests.test_dice.DiceTests.test_roll_bounds) ... ok
+test_single_dice (tests.test_dice.DiceTests.test_single_dice) ... ok
+test_two_d6 (tests.test_dice.DiceTests.test_two_d6) ... ok
+test_integration (tests.test_m2.NotationTests.test_integration) ... ok
+test_invalid (tests.test_m2.NotationTests.test_invalid) ... ok
+test_valid (tests.test_m2.NotationTests.test_valid) ... ok
+test_boundaries (tests.test_m2.TargetTests.test_boundaries) ... ok
+test_comparisons (tests.test_m2.TargetTests.test_comparisons) ... ok
+test_complement (tests.test_m2.TargetTests.test_complement) ... ok
+test_invalid (tests.test_m2.TargetTests.test_invalid) ... ok
+test_large_exact (tests.test_m2.TargetTests.test_large_exact) ... ok
+test_negative_modifier (tests.test_m2.TargetTests.test_negative_modifier) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.169s
+
+OK
