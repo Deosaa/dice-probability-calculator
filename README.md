@@ -1,41 +1,188 @@
-# Dice Probability Calculator
+# \# Dice Probability Calculator
 
-An offline desktop calculator for exact tabletop dice probabilities. Release candidate (M5); no published release yet.
+# 
 
-## Windows quick start
+# A lightweight, offline desktop application for calculating exact dice probabilities for tabletop wargames, RPGs, board games and game design.
 
-Once a Windows build is available, extract its ZIP and double-click `DiceProbabilityCalculator.exe`. No Python installation is needed for that build. The executable is unsigned; verify its source before running it.
+# 
 
-## Run from source
+# \## Features
 
-Install Python 3.12 with Tcl/Tk, open PowerShell in the project directory and run `python app.py`. If Python is not on PATH, use its full executable path. No pip packages are required to run from source.
+# 
 
-Enter notation such as `2d6+3`, an integer target, and a comparison (`>=`, `>`, `<=`, `<`, `==`, `!=`). Click Calculate to see the probability, mean, range and distribution. Roll dice generates a random result independently.
+# \- Supports D4, D6, D8, D10, D12, D20 and D100.
 
-Supports 1–100 fair dice of one size (D4, D6, D8, D10, D12, D20, D100), with an optional integer modifier. Probabilities are exact internally; percentages are rounded, large charts group adjacent outcomes, and very long fractions may be omitted from display. Mixed pools and rerolls are not supported.
+# \- Calculate pools of up to 100 dice.
 
-## Tests
+# \- Standard dice notation, including `2d6+3`.
 
-`python -m unittest discover -v`
+# \- Exact probability calculations rather than simulation estimates.
 
-On headless Linux with Xvfb and Tk installed: `xvfb-run -a python -m unittest discover -v`.
+# \- Six target comparison operators.
 
-## Build on Windows
+# \- Expected value and outcome range.
 
-From PowerShell in the project directory:
+# \- Probability distribution charts.
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-build.txt
-.\.venv\Scripts\python.exe -m PyInstaller --noconfirm --clean --onefile --windowed --name DiceProbabilityCalculator app.py
-```
+# \- Interactive dice rolling.
 
-The executable is in `dist/`. PyInstaller is a build-only dependency. Test the executable on Windows before distributing it.
+# \- No internet connection, account or telemetry required.
 
-## GitHub release procedure
+# 
 
-Create a repository and upload the project contents (including hidden `.github` and `.gitignore`). Run the Tests and Windows release build workflows. Download the Windows ZIP from the successful workflow's artifacts, verify it on Windows, then create a GitHub release and attach that ZIP. Tag pushes also trigger the build; the workflow does not automatically publish releases.
+# \## Download
 
-## License
+# 
 
-MIT; see LICENSE.
+# Download the latest Windows build from the \[GitHub Releases page](https://github.com/Deosaa/dice-probability-calculator/releases).
+
+# 
+
+# 1\. Download the Windows ZIP.
+
+# 2\. Extract the archive.
+
+# 3\. Launch `DiceProbabilityCalculator.exe`.
+
+# 
+
+# No separate Python installation is required. The executable is unsigned.
+
+# 
+
+# \## Example calculations
+
+# 
+
+# | Dice | Target | Probability |
+
+# |---|---|---:|
+
+# | 1d6 | ≥ 4 | 50% |
+
+# | 2d6 | ≥ 7 | 58.3333% |
+
+# | 2d6+3 | ≥ 10 | 58.3333% |
+
+# | 1d20 | = 20 | 5% |
+
+# | 2d6 | = 12 | 2.7778% |
+
+# 
+
+# \## Run from source
+
+# 
+
+# Python 3.12 with Tcl/Tk is recommended.
+
+# 
+
+# ```bash
+
+# python app.py
+
+# ```
+
+# 
+
+# No third-party runtime dependencies are required.
+
+# 
+
+# \## Testing
+
+# 
+
+# ```bash
+
+# python -m unittest discover -v
+
+# ```
+
+# 
+
+# On headless Linux with Xvfb and Tk installed:
+
+# 
+
+# ```bash
+
+# xvfb-run -a python -m unittest discover -v
+
+# ```
+
+# 
+
+# \## Build on Windows
+
+# 
+
+# ```powershell
+
+# python -m venv .venv
+
+# .\\.venv\\Scripts\\python.exe -m pip install -r requirements-build.txt
+
+# .\\.venv\\Scripts\\python.exe -m PyInstaller --noconfirm --clean --onefile --windowed --name DiceProbabilityCalculator app.py
+
+# ```
+
+# 
+
+# The executable will be generated in the `dist/` directory. PyInstaller is a build-only dependency.
+
+# 
+
+# \## Current limitations
+
+# 
+
+# \- Only identical-sided dice within a single pool are supported.
+
+# \- Mixed dice pools, rerolls and exploding dice are not currently supported.
+
+# \- Displayed percentages are rounded.
+
+# \- Large probability distributions group adjacent outcomes.
+
+# \- Very long exact fractions may be omitted from the interface.
+
+# 
+
+# \## Roadmap
+
+# 
+
+# Potential future improvements include:
+
+# 
+
+# \- Mixed dice pools.
+
+# \- Reroll mechanics.
+
+# \- Exploding dice.
+
+# \- Success-based dice pools.
+
+# \- Opposed roll calculations.
+
+# \- Improved probability visualization.
+
+# 
+
+# \## Contributing
+
+# 
+
+# Bug reports, feature suggestions and contributions are welcome through GitHub Issues and pull requests.
+
+# 
+
+# \## License
+
+# 
+
+# Released under the MIT License. See `LICENSE` for details.
+

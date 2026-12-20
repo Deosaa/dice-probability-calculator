@@ -22,7 +22,7 @@ class DiceApp(ttk.Frame):
     def __init__(self, root):
         super().__init__(root, padding=16)
         self.pack(fill='both', expand=True)
-        root.title('Dice Probability Calculator — M4')
+        root.title('Dice Probability Calculator — v1.0.0')
         root.geometry('760x560')
         root.minsize(480, 420)
         self.notation = tk.StringVar(value='2d6')
